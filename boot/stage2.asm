@@ -1,6 +1,6 @@
 [bits 16]
 [org 0x7E00]
-BOOT_MAGIC      equ 0x61657242
+BOOT_MAGIC      equ 0x64657242
 BOOT_INFO       equ 0x600                   
 E820_BUF        equ BOOT_INFO + 16          
 E820_MAX        equ 64
